@@ -1,0 +1,49 @@
+name: "\U0001F4A1 Предложение / Feature request"
+description: Механика, ивент, интерфейс, баланс или вопрос по игре
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип
+      options:
+        - Новая механика
+        - Ивент (например, xLuck)
+        - Интерфейс / UX
+        - Прокачка / баланс
+        - Документация
+        - Вопрос
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую проблему решаем?
+      description: Что сейчас не так или чего не хватает игроку.
+      placeholder: Захожу на вечер, а понять, что начался xLuck-ивент, можно только по чату.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое решение
+      description: "Как это должно работать. Для баланса — конкретные цифры: шанс, цена в шардах, длительность."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Какие ещё варианты рассматривали и почему этот лучше.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверка
+      options:
+        - label: Я искал в существующих issue — такой идеи ещё не было
+          required: true

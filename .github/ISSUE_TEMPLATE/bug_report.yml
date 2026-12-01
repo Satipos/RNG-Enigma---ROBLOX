@@ -1,0 +1,60 @@
+name: "\U0001F41E Bug report / Ошибка"
+description: Ошибка в игре, на лендинге или в документации
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаете делать RNG Enigma лучше! Опишите проблему максимально конкретно — так её смогут воспроизвести и починить.
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Где проблема?
+      options:
+        - В игре (Roblox)
+        - На лендинге (тестовая рулетка)
+        - В документации / README
+        - Другое
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и платформа
+      description: "Например: ПК / Windows 11, телефон / Android, Xbox"
+      placeholder: ПК, Windows 11, Chrome
+
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось?
+      description: Что произошло — и что должно было произойти.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      description: Пошагово, начиная с входа на сервер.
+      placeholder: |
+        1. Захожу на сервер…
+        2. Жму ROLL…
+        3. Вижу…
+    validations:
+      required: true
+
+  - type: input
+    id: entity
+    attributes:
+      label: Аура / улучшение / геймпасс (если касается)
+      placeholder: "Например: Fortune Charm, Галактика, AUTO SELL"
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Скриншоты / логи
+      description: Перетащите изображения сюда или вставьте вывод консоли Roblox (F9).

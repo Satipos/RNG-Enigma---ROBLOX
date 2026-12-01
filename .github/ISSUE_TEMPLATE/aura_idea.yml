@@ -1,0 +1,71 @@
+name: "\U0001F320 Идея ауры / Aura idea"
+description: Новая аура — название, редкость, шанс и цвета
+title: "[Aura] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        В игре больше 80 аур, а самая редкая ловится с шансом 1 из 500 000 000. Предложите свою — с редкостью и шансом, которые впишутся в эту лестницу.
+
+  - type: input
+    id: name
+    attributes:
+      label: Название ауры
+      placeholder: "Например: Полярное сияние"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: rarity
+    attributes:
+      label: Редкость
+      options:
+        - Обычная
+        - Необычная
+        - Редкая
+        - Эпическая
+        - Легендарная
+        - Мифическая
+        - Секретная
+    validations:
+      required: true
+
+  - type: input
+    id: chance
+    attributes:
+      label: Шанс (1 из …)
+      description: Только число после «1 из».
+      placeholder: "1200"
+    validations:
+      required: true
+
+  - type: input
+    id: colors
+    attributes:
+      label: Цвета градиента (HEX)
+      description: Два цвета — от и до.
+      placeholder: "#B88AFF → #3A2E9C"
+
+  - type: textarea
+    id: desc
+    attributes:
+      label: Описание
+      description: Одна-две строки в стиле игры — как в таблице демо-аур в README.
+      placeholder: Миллиард звёзд, ужатых в демо-ауру.
+    validations:
+      required: true
+
+  - type: textarea
+    id: look
+    attributes:
+      label: Как выглядит на персонаже
+      description: Эффект, частицы, звук, поведение при движении.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверка
+      options:
+        - label: Я посмотрел существующие issue — такой ауры ещё не предлагали
+          required: true

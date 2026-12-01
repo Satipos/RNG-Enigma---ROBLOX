@@ -1,0 +1,52 @@
+# ------------------------------------------------------------------ OS
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------------ Editors / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------------ Roblox Studio & tooling
+# Binary place/model files are not tracked by default.
+# If you keep the place file in the repo, add an exception like:
+#   !place/game.rbxlx
+*.rbxl
+*.rbxm
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo (https://rojo.space)
+sourcemap.json
+
+# Wally packages (restored from wally.toml)
+/Packages/
+/DevPackages/
+
+# Build output
+/build/
+/dist/
+/export/
+
+# ------------------------------------------------------------------ Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ------------------------------------------------------------------ Node / Python (docs tooling)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# ------------------------------------------------------------------ Logs & temp
+*.log
+npm-debug.log*
+.tmp/
