@@ -172,6 +172,8 @@ This repository is the face of the project: the game description, guides, assets
 │   │   ├── feature_request.yml    ← feature suggestion
 │   │   └── config.yml             ← links instead of empty issues
 │   └── PULL_REQUEST_TEMPLATE.md
+├── courses/
+│   └── library-course/            ← Python “Library” course: 13 days from print to pytest
 └── docs/
     └── assets/                    ← banners, screenshots, aura chips
         └── auras/                 ← 12 gradient chips
@@ -183,6 +185,10 @@ This repository is the face of the project: the game description, guides, assets
 - **Documentation fixes** — a Pull Request; the process is described in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Community rules are in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## Python “Library” course
+
+The repository hosts a [13-day Python course](courses/library-course/README.md): one project — a library card catalogue — is built up day by day, from variables and `if` statements to classes, JSON storage, generators, decorators and pytest tests. Each day is a complete program you can run and take apart; what exactly appears on each day and how to grow the project further (API, SQLite, CLI, more tests) is in the [course overview](courses/library-course/README.md). The course text is in Russian.
 
 ## License and disclaimer
 
