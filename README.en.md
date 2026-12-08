@@ -174,6 +174,7 @@ This repository is the face of the project: the game description, guides, assets
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── courses/
 │   └── library-course/            ← Python “Library” course: 13 days from print to pytest
+├── py-work/                        ← Python exercises: 13 folders “task + solution”
 └── docs/
     └── assets/                    ← banners, screenshots, aura chips
         └── auras/                 ← 12 gradient chips
@@ -189,6 +190,10 @@ Community rules are in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 ## Python “Library” course
 
 The repository hosts a [13-day Python course](courses/library-course/README.md): one project — a library card catalogue — is built up day by day, from variables and `if` statements to classes, JSON storage, generators, decorators and pytest tests. Each day is a complete program you can run and take apart; what exactly appears on each day and how to grow the project further (API, SQLite, CLI, more tests) is in the [course overview](courses/library-course/README.md). The course text is in Russian.
+
+## Exercises: py-work
+
+Alongside the course there is an [exercise section](py-work/README.md): the same 13 days written as guided tasks. Every folder holds a README with a goal, theory, step-by-step assignment, acceptance criteria and hints, plus a reference solution in `solution/` for self-checking. The track stands on its own: you can work through the days by the tasks and open the course code only to compare.
 
 ## License and disclaimer
 
